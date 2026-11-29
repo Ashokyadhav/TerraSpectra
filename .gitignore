@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TerraSpectra local datasets and generated files
+data/raw/
+data/processed/
+data/samples/
+saved_models/

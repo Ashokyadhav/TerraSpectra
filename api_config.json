@@ -1,0 +1,9 @@
+
+{
+  "model_weights_path": "models/terraspectra_v2_autoencoder.pth",
+  "normalization_min_path": "models/normalization_min.npy",
+  "normalization_max_path": "models/normalization_max.npy",
+  "expected_patch_shape": [16, 16, 216],
+  "expected_input_channels": 1,
+  "scientific_disclaimer": "Unsupervised reconstruction metrics are proxy indicators for spatial-spectral anomalies and do not establish crop disease diagnosis."
+}
